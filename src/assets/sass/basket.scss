@@ -1,0 +1,760 @@
+$brand: rgb(251, 91, 50);
+$brand-hover: rgb(232, 74, 34);
+$brand-soft: rgba(251, 91, 50, 0.1);
+$navy: rgb(36, 38, 92);
+$transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes basketFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes basketFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes basketPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+@keyframes basketBeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.14);
+  }
+  30% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.08);
+  }
+}
+
+.basket-page {
+  min-height: auto;
+  transition: background-color $transition, color $transition;
+}
+
+.basketcontainer1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: clamp(90px, 14vw, 150px) 20px;
+  gap: 10px;
+
+  .emptyicon {
+    position: relative;
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $brand-soft;
+    color: $brand;
+    margin-bottom: 8px;
+    animation: basketFloat 3s ease-in-out infinite;
+
+    .plusbadge {
+      position: absolute;
+      right: 2px;
+      bottom: 6px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: $brand;
+      color: #fff;
+      box-shadow: 0 6px 14px rgba(251, 91, 50, 0.35);
+      animation: basketPulse 2s ease-in-out infinite;
+    }
+  }
+
+  h3 {
+    margin: 0;
+    color: $navy;
+    font-size: clamp(24px, 4vw, 35px);
+    font-weight: 800;
+  }
+
+  p {
+    margin: 0 0 14px;
+    color: $brand;
+    font-size: clamp(16px, 2.2vw, 20px);
+    font-weight: 500;
+  }
+
+  .exploreBtn {
+    min-width: 215px;
+    height: 54px;
+    padding: 0 26px;
+    border-radius: 40px;
+    background-color: $brand;
+    color: #fff;
+    border: 2px solid $brand;
+    font-weight: 700;
+    font-size: clamp(17px, 2vw, 21px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(251, 91, 50, 0.25);
+    transition: all $transition;
+
+    &:hover {
+      background-color: #fff;
+      color: $brand;
+      transform: translateY(-4px);
+      box-shadow: 0 14px 28px rgba(251, 91, 50, 0.32);
+    }
+
+    &:active {
+      transform: translateY(-1px) scale(0.98);
+    }
+  }
+}
+
+.basketcontainer {
+  max-width: 1280px;
+  margin: 32px auto 0px;
+  padding: 0 20px 80px;
+
+  @media (max-width: 768px) {
+    margin: 20px auto 16px;
+    padding: 20px 0px 40px 10px;
+  }
+
+  .basket-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+
+    h3 {
+      font-size: 26px;
+      font-weight: 800;
+      color: $navy;
+      margin: 0;
+      position: relative;
+      padding-left: 14px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 5px;
+        height: 75%;
+        border-radius: 999px;
+        background: $brand;
+      }
+    }
+
+    .basket-count {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: $brand-soft;
+      color: $brand;
+      font-size: 13px;
+      font-weight: 700;
+    }
+  }
+
+  .basket-content {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+
+    @media (max-width: 1024px) {
+      flex-direction: column;
+    }
+
+    .table-wrapper {
+      flex: 1;
+      width: 100%;
+      min-width: 0;
+
+      .table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        background-color: #fff;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 1px solid #ece8e1;
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+
+        thead {
+          background-color: #f8f9fc;
+          border-bottom: 2px solid #ece8e1;
+
+          th {
+            padding: 15px 14px;
+            text-align: left;
+            font-size: 13.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            color: #475569;
+            font-weight: 700;
+            white-space: nowrap;
+          }
+        }
+
+        tbody {
+          .basket-row {
+            background-color: #fff;
+            border-bottom: 1px solid #f1ede6;
+            transition: background-color 0.25s ease, transform 0.25s ease;
+
+            &:last-child td {
+              border-bottom: none;
+            }
+
+            &:hover {
+              background-color: rgba(251, 91, 50, 0.03);
+
+              .tour-img-wrap img {
+                transform: scale(1.07);
+              }
+            }
+
+            td,
+            th {
+              padding: 16px 14px;
+              vertical-align: middle;
+              border-bottom: 1px solid #f1ede6;
+              background-color: transparent;
+            }
+
+            .tour-img-wrap {
+              width: 96px;
+              height: 76px;
+              border-radius: 10px;
+              overflow: hidden;
+              box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+              img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: transform 0.35s ease;
+              }
+            }
+
+            .tour-name {
+              font-weight: 700;
+              font-size: 15.5px;
+              color: $navy;
+              max-width: 220px;
+            }
+
+            .tour-price {
+              font-weight: 600;
+              color: #1e293b;
+              min-width: 145px;
+
+              .old-price-tag {
+                text-decoration: line-through;
+                font-size: 12.5px;
+                color: #94a3b8;
+                margin-right: 6px;
+              }
+
+              .discount-price-tag,
+              .regular-price-tag {
+                color: $brand;
+                font-weight: 800;
+                font-size: 16px;
+              }
+
+              .guest-breakdown {
+                font-size: 11.5px;
+                color: #64748b;
+                margin-top: 4px;
+              }
+
+              .item-total-tag {
+                font-weight: 800;
+                font-size: 13.5px;
+                margin-top: 6px;
+                color: $navy;
+              }
+            }
+
+            .quantity-box {
+              display: flex;
+              flex-direction: column;
+              gap: 8px;
+
+              .qty-row {
+                display: flex;
+                align-items: center;
+                gap: 6px;
+              }
+
+              .qty-label {
+                font-size: 12px;
+                font-weight: 600;
+                color: #475569;
+                min-width: 46px;
+              }
+
+              .btn-qty {
+                background-color: white;
+                color: rgb(36, 38, 92);
+                border: 1px solid rgba(128, 128, 128, 0.322);
+                width: 28px;
+                height: 28px;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 15px;
+                font-weight: 700;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                transition: all 0.2s ease;
+
+                &:hover {
+                  background-color: $brand-hover;
+                  transform: translateY(-1px) scale(1.06);
+                  color: white;
+                }
+
+                &:active {
+                  transform: scale(0.94);
+                }
+              }
+
+              .qty-value {
+                font-weight: 700;
+                font-size: 14px;
+                min-width: 22px;
+                text-align: center;
+                color: $navy;
+              }
+            }
+
+            .dateBtn {
+              width: auto;
+              height: auto;
+              background: transparent;
+              border: none;
+              cursor: pointer;
+
+              input[type="date"] {
+                padding: 7px 10px;
+                border-radius: 8px;
+                border: 1px solid #cbd5e1;
+                background: #fff;
+                color: #1e293b;
+                font-size: 13px;
+                font-weight: 500;
+                cursor: pointer;
+                transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+                &:hover,
+                &:focus {
+                  outline: none;
+                  border-color: $brand;
+                  box-shadow: 0 0 0 3px rgba(251, 91, 50, 0.15);
+                }
+              }
+            }
+
+            .btn-delete {
+              background-color: rgba(231, 111, 81, 0.12);
+              color: #e11d48;
+              border: 1px solid rgba(225, 29, 72, 0.25);
+              width: 38px;
+              height: 38px;
+              border-radius: 10px;
+              cursor: pointer;
+              font-size: 18px;
+              display: inline-flex;
+              align-items: center;
+              justify-content: center;
+              transition: all 0.22s ease;
+
+              &:hover {
+                background-color: #e11d48;
+                color: #fff;
+                transform: translateY(-2px) rotate(-4deg);
+                box-shadow: 0 6px 14px rgba(225, 29, 72, 0.25);
+              }
+
+              &:active {
+                transform: scale(0.95);
+              }
+            }
+          }
+        }
+      }
+
+      .btn-clear {
+        margin-top: 16px;
+        background-color: transparent;
+        color: #e11d48;
+        border: 1.5px solid rgba(225, 29, 72, 0.45);
+        padding: 10px 22px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+
+        &:hover {
+          background-color: #e11d48;
+          border-color: #e11d48;
+          color: #fff;
+          transform: translateY(-2px);
+        }
+
+        &:active {
+          transform: scale(0.97);
+        }
+      }
+    }
+
+    .order-summary-box {
+      width: 350px;
+      flex-shrink: 0;
+      top: 90px;
+      background: #fff;
+      border: 1px solid #ece8e1;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+      transition: background-color $transition, border-color $transition,
+        box-shadow $transition;
+
+      @media (max-width: 1024px) {
+        width: 100%;
+        position: static;
+      }
+
+      h4 {
+        font-size: 20px;
+        font-weight: 800;
+        margin: 0 0 18px;
+        color: $navy;
+        border-bottom: 1px solid #f1ede6;
+        padding-bottom: 12px;
+      }
+
+      .summary-title {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+        border-radius: 10px;
+        background: #f8f9fc;
+        transition: transform 0.2s ease, background-color 0.2s ease;
+
+        &:hover {
+          transform: translateX(3px);
+          background: $brand-soft;
+        }
+
+        .summary-date {
+          font-size: 12px;
+          color: #64748b;
+        }
+
+        h5 {
+          margin: 0;
+          font-size: 14px;
+          font-weight: 700;
+          color: $navy;
+        }
+      }
+
+      .summary-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 20px 0 22px;
+        padding-top: 14px;
+        border-top: 1px dashed #cbd5e1;
+        font-size: 16px;
+        font-weight: 600;
+        color: #334155;
+
+        .price-amount {
+          color: $brand;
+          font-size: 24px;
+          font-weight: 800;
+          animation: floatSlow 3.2s ease-in-out infinite;
+        }
+      }
+
+      .btn-checkout {
+        width: 100%;
+        background-color: $brand;
+        color: #fff;
+        border: none;
+        padding: 14px 18px;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(251, 91, 50, 0.28);
+        transition: all $transition;
+
+        &:hover {
+          background-color: $brand-hover;
+          transform: translateY(-2px);
+          box-shadow: 0 12px 26px rgba(251, 91, 50, 0.36);
+        }
+
+        &:active {
+          transform: translateY(0) scale(0.98);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .basketcontainer .basket-content .table-wrapper .table {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    thead {
+      display: none;
+    }
+
+    tbody {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+
+      .basket-row {
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid #ece8e1;
+        border-radius: 14px;
+        padding: 12px 14px;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+
+        td,
+        th {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          padding: 9px 4px;
+          border-bottom: 1px dashed #f1ede6;
+          text-align: right;
+
+          &:last-child {
+            border-bottom: none;
+          }
+
+          &::before {
+            content: attr(data-label);
+            font-weight: 700;
+            font-size: 12.5px;
+            color: #64748b;
+            text-align: left;
+            flex-shrink: 0;
+          }
+        }
+
+        .tour-img-wrap {
+          width: 84px;
+          height: 66px;
+        }
+
+        .tour-name {
+          max-width: none;
+        }
+      }
+    }
+  }
+}
+
+.darkmode {
+  .basket-page {
+    background: rgb(18, 26, 45);
+    color: #e2e8f0;
+  }
+
+  .basketcontainer1 {
+    h3 {
+      color: #f8fafc;
+    }
+
+    .exploreBtn:hover {
+      background-color: #0f172a;
+      color: $brand;
+    }
+  }
+
+  .basketcontainer {
+    .basket-header {
+      h3 {
+        color: #f8fafc;
+      }
+    }
+
+    .basket-content {
+      .table-wrapper {
+        .table {
+          background-color: #0f172a;
+          border-color: #1e293b;
+          box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+
+          thead {
+            background-color: #162036;
+            border-bottom-color: #1e293b;
+
+            th {
+              background-color: #162036;
+              color: #cbd5e1;
+            }
+          }
+
+          tbody {
+            .basket-row {
+              background-color: #0f172a;
+              border-bottom-color: #1e293b;
+
+              &:hover {
+                background-color: #162036;
+              }
+
+              td,
+              th {
+                background-color: #0f172a;
+                border-bottom-color: #1e293b;
+                color: #e2e8f0;
+              }
+
+              .tour-name,
+              .tour-price,
+              .tour-price .item-total-tag,
+              .quantity-box .qty-value {
+                color: #f1f5f9;
+              }
+
+              .tour-price .guest-breakdown,
+              .quantity-box .qty-label {
+                color: #94a3b8;
+              }
+
+              .quantity-box .btn-qty {
+                background-color: #1e293b;
+                color: #f8fafc;
+                border-color: #334155;
+
+                &:hover {
+                  background-color: $brand-hover;
+                  color: #fff;
+                }
+              }
+
+              .dateBtn input[type="date"] {
+                background: #1e293b;
+                color: #f1f5f9;
+                border-color: #334155;
+              }
+            }
+          }
+        }
+      }
+
+      .order-summary-box {
+        background: #0f172a;
+        border-color: #1e293b;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+
+        h4,
+        .summary-title h5 {
+          color: #f1f5f9;
+        }
+
+        h4 {
+          border-bottom-color: #1e293b;
+        }
+
+        .summary-title {
+          background: #162036;
+
+          .summary-date {
+            color: #94a3b8;
+          }
+        }
+
+        .summary-row {
+          color: #e2e8f0;
+          border-top-color: #1e293b;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .basketcontainer .basket-content .table-wrapper .table {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+
+      tbody .basket-row {
+        background: #0f172a;
+        border-color: #1e293b;
+
+        td,
+        th {
+          background: #0f172a;
+          border-bottom-color: #1e293b;
+
+          &::before {
+            color: #94a3b8;
+          }
+        }
+      }
+    }
+  }
+}

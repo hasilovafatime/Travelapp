@@ -1,0 +1,160 @@
+$brand: rgb(251, 91, 50);
+
+@keyframes heroZoom {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.dupl-hero {
+  position: relative;
+  width: 100%;
+  height: 75vh;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  overflow: hidden;
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-image: var(--hero-light);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation: heroZoom 18s ease-in-out infinite;
+    will-change: transform;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(rgba(10, 15, 28, 0.52), rgba(10, 15, 28, 0.62));
+    }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    color: #ffffff;
+  }
+
+  .line {
+    width: 60px;
+    height: 4px;
+    margin: 0 auto 16px auto;
+    background-color: $brand;
+    border-radius: 2px;
+  }
+
+  .bread-links {
+    p {
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin: 0;
+      color: #ffffff;
+
+      .crumplink {
+        text-decoration: none !important;
+        color: #ffffff;
+        transition: color 0.25s ease;
+
+        &:hover {
+          color: $brand;
+        }
+
+        span {
+          color: #ffffff;
+        }
+      }
+
+      span {
+        color: #e2e8f0;
+      }
+    }
+  }
+}
+
+.darkmode {
+  .dupl-hero {
+    .hero-bg {
+
+      &::after {
+        background: linear-gradient(rgba(18, 26, 45, 0.8), rgba(18, 26, 45, 0.8));
+      }
+    }
+
+    .bread-links {
+      p {
+        .crumplink {
+          &:hover {
+            color: $brand;
+          }
+        }
+
+        span {
+          color: #cbd5e1;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .dupl-hero {
+    height: 60vh;
+    min-height: 360px;
+
+    h1 {
+      font-size: 2.3rem;
+    }
+
+    .bread-links p {
+      font-size: 1.15rem;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .dupl-hero {
+    height: 50vh;
+    min-height: 300px;
+
+    h1 {
+      font-size: 1.85rem;
+    }
+
+    .line {
+      width: 48px;
+      margin-bottom: 12px;
+    }
+
+    .bread-links p {
+      font-size: 1rem;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dupl-hero .hero-bg {
+    animation: none;
+  }
+}

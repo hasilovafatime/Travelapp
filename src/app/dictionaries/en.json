@@ -1,0 +1,268 @@
+{
+    "nav": {
+    "home": "Home",
+    "about": "About",
+    "tour": "Tours",
+    "desti": "Destinations",
+    "pages": "Pages",
+    "con": "Contact",
+    "check": "Checkout",
+    "members": "Members",
+    "dash": "Dashboard"
+
+
+    
+    },
+    "hero": {
+        "title":"Plan Your Perfect Escape",
+        "herotit":"Your Path To Adventure Starts Here",
+        "disco":"Discover Now",
+        "rating": "Rating",
+        "desti": "Destinations"
+    },
+    "contact": {
+    "selectCountry": "Select Country",
+     "successMsg": "Message sent successfully",
+     "title": "Contact",
+  "btnText": "Contact Us",
+  "heading": "Feel Free to Write us Anytime",
+  "badge": "Contact İnformation",
+  "hotline": "Hot Line",
+  "sendEmail": "Send Email",
+  "address": "Our Address",
+  "namePlaceholder": "Name",
+  "phonePlaceholder": "Phone Number",
+  "emailPlaceholder": "Email Address",
+  "messagePlaceholder": "Write a Message",
+  "sendBtn": "Send a Message",
+    "countries": {
+      "Kenya": "Kenya",
+      "Australia": "Australia",
+      "Switzerland": "Switzerland",
+      "Austria": "Austria",
+      "Iceland": "Iceland",
+      "Peru": "Peru",
+      "Indonesia": "Indonesia",
+      "France": "France",
+      "Norway": "Norway",
+      "Canada": "Canada"
+    }
+  },
+  "common": {
+    "home": "Home"
+  },
+   "footer": {
+    "description": "We take care of every detail you can travel with confidence ease",
+    "callUs": "Call Us 24/7",
+    "followUs": "Follow Us",
+    "quickLinks": {
+      "title": "Quick Links",
+      "featuredTours": "Home",
+      "destinations": "About",
+      "travelGuides": "Destinations",
+      "travelInsurance": "FAQ",
+      "tourType": "Contact"
+    },
+    "popularLocation": {
+      "title": "Popular Location",
+      "featuredTours": "Savannas",
+      "destinations": "Alpine Peaks",
+      "travelGuides": "Glaciers",
+      "travelInsurance": "Tropical Isles",
+      "tourType": "The Rockies"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "subtitle": "Subscribe to our newsletter",
+      "placeholder": "E-mail",
+      "button": "Subscribe"
+    },
+    "copyright": "Copyright © 2026, All rights reserved. Powered by Havezich."
+  },
+  "cart": {
+    "head": "Cart",
+    "title": "Basket",
+    "img": "Image",
+    "tourName": "Tour name",
+    "price": "Price",
+    "quantity": "Quantity",
+    "date": "Date",
+    "delete": "Delete",
+    "clearAll": "Clear All",
+    "orderSummary": "Order Summary",
+    "totalPrice": "Total Price",
+    "proceedToCheckout": "Proceed to Checkout",
+    "noDateSelected": "No date selected",
+    "qtyDecreased": "Quantity Decreased!",
+    "qtyUpdated": "Quantity Updated!",
+    "deleteConfirmTitle": "Are you sure?",
+    "deleteConfirmText": "You won't be able to revert this!",
+    "deleteConfirmBtn": "Yes, delete it!",
+    "deleteCancelBtn": "No, cancel",
+    "deletedTitle": "Deleted!",
+    "empty": "Ohhh... Your basket is empty",
+"deletedText": "The product has been deleted."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "fname": "First Name",
+    "lname": "Last Name",
+    "email": "Email",
+    "city": "City",
+    "country": "Country",
+    "payNow": "Pay Now",
+    "orderSummary": "Order Summary",
+    "date": "Date",
+    "personCount": "Persons",
+    "price": "Price",
+    "totalAmount": "Total Amount",
+    "notSelected": "Not selected",
+    "fillRequired": "Please fill in all required fields.",
+    "successTitle": "Payment Successful!",
+    "successText": "Your order has been completed successfully.",
+    "errorTitle": "Payment Error",
+    "errorText": "An error occurred during payment. Please try again."
+  },
+  "filter": {
+    "destinations": "Destinations",
+    "tourtypes": "Tour types",
+    "activity": "Activity",
+    "duration": "Duration",
+    "price": "Price"
+},
+"about": {
+    "get_to_know_us": "GET TO KNOW US",
+    "title": "Experience the World with Our Company",
+    "description": "We have been crafting unique, safe, and unforgettable travel experiences for over a decade.Our mission is to connect you with the world's hidden gems.",
+    "free_consultation": {
+      "title": "Free Consultaion",
+      "description": "Get a personalized, cost-free consultation to design your perfect holiday itinerary."
+    },
+    "features": [
+      "10+ Years of Professional Travel Experiencei",
+      "100% Flexible & Custom Tour Packages",
+      "Expert & Certified Local Guides"
+    ],
+    "explore_more": "Explore More",
+    "beautiful_places": "Beautiful Places"
+  },
+  "testimonials": {
+    "badge": "TESTIMONIALS",
+    "title": "See What They Are Talking About?",
+    "items": [
+      {
+        "id": 1,
+        "customer": "David Brown",
+        "profession": "Founder & CEO",
+        "description": "Booking our tour through Travivu was the best decision we made! The itinerary was perfectly organized, and the guides were exceptionally knowledgeable. Highly recommended!"
+      },
+      {
+        "id": 2,
+        "customer": "Wade Warren",
+        "profession": "President of Sales",
+        "description": "An unforgettable experience from start to finish. The customer support team went above and beyond to ensure our trip was seamless and comfortable."
+      },
+      {
+        "id": 3,
+        "customer": "Jessica Anderson",
+        "profession": "Content Creator",
+        "description": "Incredible service and amazing destination choices. Everything was handled with great attention to detail. I will definitely be planning my next vacation with them!"
+      },
+      {
+        "id": 4,
+        "customer": "Alex Watson",
+        "profession": "Web Designer",
+        "description": "Top-notch travel platform! Finding and booking top-rated activities took only a few clicks. Made our family holiday completely stress-free."
+      }
+    ]
+  },
+  "choose": {
+    "badge": "WHY CHOOSE US",
+    "title": "Why You Should Choose Our Company",
+    "btn": "Explore More",
+    "f1": "Professional & Certified",
+    "f2": "Best Price Guarantee",
+    "f3": "Get Instant Tour Bookings",
+    "f4": "Experienced Guide"
+  },
+  "gotravel": {
+    "badge": "WHY CHOOSE US",
+    "title": "Why You Should Choose Our Company",
+    "desc": "We organize comfortable, safe, and affordable tours all around the world. With years of experience and our professional team, we turn your dream vacation into reality.",
+    "price_title": "Best Price Guarantee",
+    "price_desc": "We offer top-tier tour packages tailored to your budget with completely transparent pricing and no hidden fees.",
+    "happy_travelers": "Happy Travelers",
+    "satisfaction_rate": "Satisfaction Rate",
+    "btn": "Discover More"
+  },
+  "members": {
+    "guide": "Tour guides",
+    "aboutguide": "About Me",
+    "exp": "Experiences",
+    "discount": "Discount",
+    "desc": "With our professional team, we organize unforgettable journeys to every corner of the world. Each tour package is thoughtfully planned for your comfort, safety, and new discoveries.",
+    "mtitle": "Friendly Guides",
+    "m1title": "Safety Travel",
+    "desc2": "Our experienced guides support you every step of the way and introduce you to local culture up close.",
+    "desc3": "We ensure your peace of mind throughout your trip with full insurance and reliable routes.",
+    "award": "Award Winning",
+    "span1": "Customized tour packages for every budget and taste",
+    "span2": "24/7 responsive customer support and hotel reservations",
+    "span3": "Exclusive excursions to local historical landmarks"
+
+  },
+   "wishlist": {
+    "empty": "Ohhh... Your wishlist is empty",
+    "emptySub": "But it doesn't have to be.",
+    "explore": "Explore tours",
+    "title": "Wishlist",
+    "clear": "Clear all",
+    "price": "Price",
+    "remove": "Remove",
+    "summary": "Wishlist summary",
+    "saved": "Saved tours",
+    "total": "Total price",
+    "bookAll": "Book all tours",
+    "more": "Add more tours"
+  },
+  "faq": {
+"title": "Frequently Asked Questions",
+"ques": "Have questions you want answers to?"
+
+  },
+  "sidebar": {
+    "title": "Discover the World, Full Adventure at a Time! ",
+    "cont": "Get In Touch",
+    "Follow": "Follow Us"
+  },
+  "login": {
+   "welcomeTitle": "Welcome!",
+    "redirectingAdmin": "Redirecting to admin panel...",
+    "redirectingTours": "Redirecting to tours...",
+    "loggedInText": "You are logged in.",
+    "adminPanel": "Admin Panel",
+    "viewTours": "View tours",
+    "logout": "Logout",
+    "title": "Login",
+    "registerTitle": "Register",
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "fullNamePlaceholder": "Full name",
+    "noAccount": "Don't have an account?",
+    "acco": "Already have an account?",
+    "registerSuccess": "Registration successful! Please verify your email.",
+    "team": "Meet Our Team"
+
+  },
+  "blog": {
+    "ourBlog": "Our Blog",
+    "latestTravelStories": "Latest Travel Stories & Tips",
+    "viewAllPosts": "View All Posts",
+    "featuredTours": "Featured Tours",
+    "mostFavoriteTourPlace": "Most Favorite Tour Place",
+    "activities": "Activities",
+    "exploreActivities": "Explore Beautiful Activities Around World",
+    "exploreMore": "Explore More"
+  }
+
+}

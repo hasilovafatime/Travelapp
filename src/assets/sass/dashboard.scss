@@ -1,0 +1,518 @@
+$brand: rgb(251, 91, 50);
+$navy: rgb(35, 37, 91);
+
+.dashmsg {
+  padding: 32px 20px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.dashcontainer {
+  width: 100%;
+  padding: 55px 4% 70px;
+  background-color: #fcf8f5;
+  box-sizing: border-box;
+  transition: background-color 0.35s ease;
+
+  .dashtitle {
+    max-width: 1280px;
+    margin: 0 auto 24px;
+    font-size: 30px;
+    font-weight: 800;
+    color: $navy;
+    transition: color 0.3s ease;
+  }
+
+  .dashform {
+    max-width: 1280px;
+    margin: 0 auto 32px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(35, 37, 91, 0.05);
+    box-sizing: border-box;
+    transition: background-color 0.35s ease, border-color 0.35s ease,
+      box-shadow 0.35s ease;
+
+    h3 {
+      margin: 0 0 18px;
+      font-size: 20px;
+      font-weight: 700;
+      color: $navy;
+      transition: color 0.3s ease;
+    }
+
+    .dasherror {
+      margin: 0 0 14px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(233, 69, 96, 0.1);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #e94560;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .formrow {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 15px;
+      font-size: 15px;
+      font-family: inherit;
+      color: $navy;
+      background: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 14px;
+      box-sizing: border-box;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease,
+        background-color 0.25s ease;
+
+      &::placeholder {
+        color: #94a3b8;
+      }
+
+      &:focus {
+        background: #ffffff;
+        border-color: $brand;
+        box-shadow: 0 0 0 3px rgba($brand, 0.14);
+      }
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .formpreview {
+      width: 100%;
+      max-width: 420px;
+      height: 200px;
+      padding: 0;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 6px 18px rgba(35, 37, 91, 0.08);
+    }
+
+    .dashbtns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 4px;
+
+      .saveBtn {
+        height: 44px;
+        padding: 0 26px;
+        font-size: 15px;
+        font-weight: 700;
+        color: #ffffff;
+        background: $brand;
+        border: 1px solid $brand;
+        border-radius: 25px;
+        cursor: pointer;
+        box-shadow: 0 6px 18px rgba(251, 91, 50, 0.25);
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: $navy;
+          border-color: $navy;
+          transform: translateY(-2px);
+          box-shadow: 0 8px 20px rgba(35, 37, 91, 0.25);
+        }
+      }
+
+      .cancelBtn {
+        height: 44px;
+        padding: 0 24px;
+        font-size: 15px;
+        font-weight: 600;
+        color: #475569;
+        background: #f1f5f9;
+        border: 1px solid rgba(148, 163, 184, 0.3);
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: #64748b;
+          border-color: #64748b;
+          color: #ffffff;
+        }
+      }
+    }
+  }
+
+  .dashsearch {
+    position: relative;
+    max-width: 1280px;
+    margin: 0 auto 22px;
+
+    input {
+      width: 100%;
+      max-width: 420px;
+      height: 48px;
+      padding: 0 20px 0 46px;
+      font-size: 15px;
+      color: $navy;
+      background: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 30px;
+      box-sizing: border-box;
+      outline: none;
+      box-shadow: 0 4px 14px rgba(35, 37, 91, 0.04);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+
+      &::placeholder {
+        color: #94a3b8;
+      }
+
+      &:focus {
+        border-color: $brand;
+        box-shadow: 0 0 0 3px rgba($brand, 0.14);
+      }
+    }
+
+    .searchicon {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 20px;
+      color: $brand;
+      pointer-events: none;
+    }
+  }
+
+  .dashtablewrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(35, 37, 91, 0.05);
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+
+    .dashtable {
+      width: 100%;
+      border-collapse: collapse;
+
+      th {
+        padding: 15px 16px;
+        font-size: 14px;
+        font-weight: 700;
+        text-align: left;
+        color: #ffffff;
+        background: $brand;
+        white-space: nowrap;
+      }
+
+      td {
+        padding: 13px 16px;
+        font-size: 14px;
+        font-weight: 500;
+        color: $navy;
+        vertical-align: middle;
+        border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        transition: background-color 0.2s ease, color 0.3s ease;
+      }
+
+      tbody tr {
+        transition: background-color 0.2s ease;
+
+        &:hover td {
+          background-color: #fff7f4;
+        }
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+
+      .tableimg {
+        width: 74px;
+        height: 52px;
+        object-fit: cover;
+        border-radius: 10px;
+        display: block;
+        border: 1px solid rgba(226, 232, 240, 0.9);
+      }
+
+      .action-btns {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+      }
+
+      .editBtn,
+      .deleteBtn {
+        height: 36px;
+        padding: 0 15px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #ffffff;
+        border: none;
+        border-radius: 18px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.25s ease;
+
+        &:hover {
+          transform: translateY(-1px);
+          opacity: 0.92;
+        }
+      }
+
+      .editBtn {
+        background: $brand;
+
+        &:hover {
+          background: $navy;
+        }
+      }
+
+      .deleteBtn {
+        background: #e94560;
+        padding: 0 11px;
+
+        &:hover {
+          background: #c82333;
+        }
+      }
+    }
+  }
+}
+
+/* ==========================================
+   RESPONSIVLİK
+   ========================================== */
+
+@media (max-width: 768px) {
+  .dashcontainer {
+    padding: 36px 16px 50px;
+
+    .dashtitle {
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+
+    .dashform {
+      padding: 20px;
+      border-radius: 18px;
+
+      .formrow {
+        grid-template-columns: 1fr;
+      }
+
+      .dashbtns {
+        .saveBtn,
+        .cancelBtn {
+          flex: 1;
+          min-width: 130px;
+        }
+      }
+    }
+
+    .dashsearch input {
+      max-width: 100%;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .dashcontainer {
+    padding: 28px 14px 42px;
+
+    .dashtitle {
+      font-size: 22px;
+    }
+
+    .dashform {
+      padding: 16px;
+
+      h3 {
+        font-size: 18px;
+      }
+
+      .formpreview {
+        height: 165px;
+      }
+
+      .dashbtns {
+        flex-direction: column;
+
+        .saveBtn,
+        .cancelBtn {
+          width: 100%;
+        }
+      }
+    }
+
+    .dashtablewrap {
+      border-radius: 16px;
+
+      .dashtable {
+        th,
+        td {
+          padding: 10px 12px;
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}
+
+/* ==========================================
+   DARK MODE
+   ========================================== */
+
+.darkmode {
+  .dashcontainer {
+    background-color: rgb(18, 26, 45);
+
+    .react-loading-skeleton {
+      --base-color: #18223a !important;
+      --highlight-color: #243354 !important;
+      background-color: #18223a !important;
+    }
+
+    .dashtitle,
+    .dashform h3 {
+      color: #ffffff;
+    }
+
+    .dashform {
+      background: rgb(24, 34, 58);
+      border-color: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+
+      input,
+      select,
+      textarea {
+        background: rgb(18, 26, 45);
+        border-color: rgba(255, 255, 255, 0.12);
+        color: #f8fafc;
+
+        &::placeholder {
+          color: #94a3b8;
+        }
+
+        &:focus {
+          background: rgb(15, 22, 40);
+          border-color: $brand;
+          box-shadow: 0 0 0 3px rgba($brand, 0.2);
+        }
+      }
+
+      .formpreview {
+        border-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .dashbtns {
+        .saveBtn {
+          background: $brand;
+          border-color: $brand;
+          color: #ffffff;
+
+          &:hover {
+            background: #ffffff;
+            border-color: #ffffff;
+            color: $navy;
+          }
+        }
+
+        .cancelBtn {
+          background: rgba(255, 255, 255, 0.08);
+          border-color: rgba(255, 255, 255, 0.12);
+          color: #cbd5e1;
+
+          &:hover {
+            background: #cbd5e1;
+            border-color: #cbd5e1;
+            color: rgb(18, 26, 45);
+          }
+        }
+      }
+    }
+
+    .dashsearch {
+      input {
+        background: rgb(24, 34, 58);
+        border-color: rgba(255, 255, 255, 0.12);
+        color: #f8fafc;
+
+        &::placeholder {
+          color: #94a3b8;
+        }
+
+        &:focus {
+          border-color: $brand;
+          box-shadow: 0 0 0 3px rgba($brand, 0.2);
+        }
+      }
+
+      .searchicon {
+        color: $brand;
+      }
+    }
+
+    .dashtablewrap {
+      background: rgb(24, 34, 58);
+      border-color: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+
+      .dashtable {
+        th {
+          background: $brand;
+          color: #ffffff;
+        }
+
+        td {
+          color: #f1f5f9;
+          border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        tbody tr:hover td {
+          background-color: rgba($brand, 0.1);
+        }
+
+        .tableimg {
+          border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .editBtn {
+          background: $brand;
+          color: #ffffff;
+
+          &:hover {
+            background: #ffffff;
+            color: $navy;
+          }
+        }
+      }
+    }
+  }
+
+  .dashmsg {
+    color: #94a3b8;
+  }
+}

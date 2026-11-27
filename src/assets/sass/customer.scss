@@ -1,0 +1,110 @@
+.customer-section {
+  background-color: rgb(255, 241, 230); 
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+
+  .customer-container {
+    width: 90%;
+    max-width: 1100px; 
+
+    .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: rgb(93, 55, 25);
+    }
+
+    .section-subtitle {
+      color: #666;
+      margin-bottom: 40px;
+    }
+  }
+
+  .mySwiper {
+    padding-bottom: 60px; 
+    
+    .swiper-button-next, .swiper-button-prev {
+      width: 30px; height: 30px;
+      border-radius: 10px;
+      background-color: rgb(186, 104, 39);
+      color: white;
+      svg{
+        width: 20px; height: 20px;
+      }
+      &::after {  font-weight: bold; }
+    }
+    
+    .swiper-pagination-bullet-active {
+      background: #c47b4d;
+    }
+  }
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 25px;
+    overflow: hidden;
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+    margin: 10px;
+
+    .img-wrapper {
+      img {
+        width: 100%;
+        height: 400px; 
+        object-fit: cover;
+        border-radius: 20px;
+      }
+    }
+
+    .card-body {
+      padding: 20px 40px;
+      text-align: left;
+
+      .quote-icon {
+        font-size: 80px;
+        color: #c47b4d;
+        font-family: serif;
+        line-height: 0.5;
+        display: block;
+        margin-bottom: 20px;
+      }
+
+      .testimonial-text {
+        font-size: 26px;
+        font-weight: 600;
+        color: #2d2d2d;
+        line-height: 1.4;
+        margin-bottom: 30px;
+      }
+
+      .user-name {
+        font-size: 22px;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 2px;
+      }
+
+      .user-location {
+        font-size: 15px;
+        color: #888;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    padding: 15px;
+    .img-wrapper img { height: 250px; }
+    .card-body {
+      padding: 20px 10px;
+      .testimonial-text { font-size: 18px; }
+    }
+  }
+}
+.darkmode{
+  .customer-section{
+    background-color:  rgb(18, 26, 45);
+
+  }
+}

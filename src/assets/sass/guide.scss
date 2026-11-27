@@ -1,0 +1,447 @@
+.guide-section {
+  padding: 70px 0px 70px 0px;
+border-top: 1px solid rgba(0, 0, 0, 0.07);
+  .container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+
+  .title {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    color:  rgb(36, 38, 92);
+    margin: 0 0 12px;
+    text-transform: capitalize;
+  }
+
+  .titleline {
+    display: block;
+    width: 70px;
+    height: 5px;
+    border-radius: 10px;
+    margin: 0 auto 40px;
+    background: linear-gradient(90deg, rgb(251,91,50));
+  }
+}
+
+.guidecard {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #f7f8fa;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: guideFadeUp 0.7s ease both;
+
+  .image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+
+    .image-link {
+      position: absolute;
+      inset: 0;
+      display: block;
+      text-decoration: none;
+    }
+
+    .card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.7s ease;
+    }
+
+    .role-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #122240;
+      font-size: 12px;
+      font-weight: 600;
+      z-index: 2;
+      pointer-events: none;
+      transition: all 0.35s ease;
+    }
+
+    .img-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 22px;
+      background: linear-gradient(to top, rgba(18, 34, 64, 0.85), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+
+      .view-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 22px;
+        border-radius: 30px;
+        background: rgb(251,91,50);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        transform: translateY(25px);
+        transition: transform 0.45s ease;
+
+        svg {
+          transition: transform 0.3s ease;
+        }
+      }
+    }
+
+    .socials {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      .soc {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fff;
+        color: #122240;
+        text-decoration: none;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+        opacity: 0;
+        transform: translateX(25px);
+        transition: transform 0.4s ease, opacity 0.4s ease,
+          background 0.25s ease, color 0.25s ease;
+
+        &:nth-child(2) { transition-delay: 0.06s, 0.06s, 0s, 0s; }
+        &:nth-child(3) { transition-delay: 0.12s, 0.12s, 0s, 0s; }
+
+        &.facebook:hover  { background: #1877f2; color: #fff; }
+        &.instagram:hover { background: #e4405f; color: #fff; }
+        &.linkedin:hover  { background: #0a66c2; color: #fff; }
+      }
+    }
+  }
+
+  .card-body {
+    position: relative;
+    display: block;
+    padding: 20px 25px 26px;
+    background-color: #f7f8fa;
+    text-align: left;
+    text-decoration: none;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 25px;
+      width: 0;
+      height: 3px;
+      border-radius: 3px;
+      background: rgb(251,91,50);
+      transition: width 0.45s ease;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: rgb(36, 38, 92);
+      margin: 0 0 5px;
+      transition: color 0.3s ease;
+    }
+
+    .card-text {
+      font-size: 14px;
+      color: #6c757d;
+      margin: 0;
+    }
+  }
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 45px rgba(255, 157, 61, 0.22);
+
+    .image-wrapper {
+      .card-img {
+        transform: scale(1.1);
+      }
+
+      .img-overlay {
+        opacity: 1;
+
+        .view-btn {
+          transform: translateY(0);
+        }
+      }
+
+      .role-badge {
+        background: rgb(251,91,50);
+        color: #fff;
+      }
+
+      .socials .soc {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .card-body {
+      &::before {
+        width: 60px;
+      }
+
+      .card-title {
+        color: rgb(251,91,50);
+      }
+    }
+
+    .view-btn svg {
+      transform: translateX(4px);
+    }
+  }
+}
+
+@keyframes guideFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.guide-wrap {
+  position: relative;
+
+  .guide-nav {
+    position: absolute;
+    top: calc(50% - 30px);
+    z-index: 10;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    color: rgb(251,91,50);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &.prev { left: 0; }
+    &.next { right: 0; }
+
+    &:hover {
+      background: rgb(251,91,50);
+      color: #fff;
+      transform: scale(1.1);
+    }
+  }
+}
+
+.guide-swiper {
+  padding: 20px 10px 55px !important;
+
+  .swiper-pagination {
+    bottom: 10px !important;
+
+    .swiper-pagination-bullet {
+      width: 8px;
+      height: 8px;
+      background: #b5b5b5;
+      opacity: 1;
+      transition: all 0.3s ease;
+    }
+
+    .swiper-pagination-bullet-active {
+      background:rgb(251,91,50);
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .guide-section {
+    .container {
+      max-width: 1500px;
+    }
+
+    .title {
+      font-size: 44px;
+    }
+  }
+
+  .guidecard .image-wrapper {
+    height: 380px;
+  }
+}
+
+@media (max-width: 991px) {
+  .guide-section {
+    padding: 55px 0;
+
+    .title {
+      font-size: 32px;
+    }
+  }
+
+  .guidecard .image-wrapper {
+    height: 320px;
+  }
+}
+
+@media (max-width: 599px) {
+  .guide-section {
+    padding: 40px 0;
+
+    .title {
+      font-size: 26px;
+    }
+
+    .titleline {
+      margin-bottom: 25px;
+    }
+  }
+
+  .guidecard {
+    .image-wrapper {
+      height: 350px;
+
+      .socials .soc {
+        width: 34px;
+        height: 34px;
+      }
+    }
+
+
+    .card-body {
+      padding: 16px 20px 22px;
+
+      .card-title {
+        font-size: 18px;
+      }
+    }
+  }
+
+  .guide-wrap .guide-nav {
+    display: none;
+  }
+}
+
+@media (hover: none) {
+  .guidecard .image-wrapper {
+    .img-overlay {
+      opacity: 1;
+      background: linear-gradient(to top, rgba(18, 34, 64, 0.7), transparent 45%);
+
+      .view-btn {
+        transform: translateY(0);
+      }
+    }
+
+    .socials .soc {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
+
+.darkmode {
+  .guide-section{
+    background-color:  rgb(18, 26, 45);
+border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .guide-section .title {
+    color: #f2f6fc;
+
+  }
+
+  .guidecard {
+    background-color: #112444;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    .image-wrapper {
+      .role-badge {
+        background: rgba(10, 20, 38, 0.85);
+        color: #f2f6fc;
+      }
+
+      .img-overlay .view-btn {
+        color: #0a1426;
+      }
+
+      .socials .soc {
+        background: rgba(10, 20, 38, 0.88);
+        color: #f2f6fc;
+
+        &.facebook:hover  { background: #1877f2; color: #fff; }
+        &.instagram:hover { background: #e4405f; color: #fff; }
+        &.linkedin:hover  { background: #0a66c2; color: #fff; }
+      }
+    }
+
+    .card-body {
+      background-color: #112444;
+
+      .card-title {
+        color: #f2f6fc;
+      }
+
+      .card-text {
+        color: #aab7cc;
+      }
+    }
+
+    &:hover {
+      box-shadow: 0 22px 45px rgba(251, 91, 50, 0.2);
+
+      .image-wrapper .role-badge {
+        background: rgb(251,91,50);
+        color: #0a1426;
+      }
+
+      .card-body .card-title {
+        color: rgba(251, 90, 50, 0.815);
+      }
+    }
+  }
+
+  .guide-wrap .guide-nav {
+    background: #112444;
+    color: rgb(251,91,50);
+
+    &:hover {
+      background: rgb(251,91,50);
+      color: #0a1426;
+    }
+  }
+
+  .guide-swiper .swiper-pagination {
+    .swiper-pagination-bullet {
+      background: #556277;
+    }
+
+    .swiper-pagination-bullet-active {
+      background: rgb(251,91,50);
+    }
+  }
+}

@@ -1,0 +1,666 @@
+$brand: rgb(251, 91, 50);
+$navy: rgb(35, 37, 91);
+
+.contact-page {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  background-color: #fcf8f5;
+  transition: background-color 0.35s ease;
+}
+
+.contactall {
+  height: auto;
+  padding-top: 50px;
+  padding-left: 70px;
+  padding-right: 70px;
+  width: 100%;
+
+  .sharp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h1 {
+      color: $navy;
+      font-size: 50px;
+      font-weight: bold;
+      text-align: center;
+      max-width: 600px;
+      width: 100%;
+      margin-top: 14px;
+      transition: color 0.3s ease;
+    }
+
+    button {
+      width: 190px;
+      height: 36px;
+      display: inline-flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: rgba($brand, 0.1);
+      border: none;
+      border-radius: 20px;
+      cursor: default;
+      transition: background-color 0.3s ease;
+
+      .iconplane {
+        color: $brand;
+        transform: rotate(-25deg);
+      }
+
+      span {
+        color: $brand;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 0.6px;
+      }
+    }
+  }
+
+  .tracont {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+    padding-top: 60px;
+
+    .planecard {
+      width: 48%;
+
+      .card {
+        width: 100%;
+        height: 100%;
+        border-radius: 25px;
+        background-color: $navy;
+        border: none;
+        overflow: hidden;
+        padding-bottom: 40px;
+        box-shadow: 0 12px 32px rgba(35, 37, 91, 0.14);
+        transition: transform 0.35s ease, box-shadow 0.35s ease,
+          background-color 0.35s ease;
+
+        &:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 20px 42px rgba(35, 37, 91, 0.2);
+
+          .image-wrapper .planecon {
+            transform: scale(1.05);
+          }
+        }
+
+        .image-wrapper {
+          position: relative;
+          width: 100%;
+          height: 280px;
+          overflow: visible;
+
+          .planecon {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-top-left-radius: 25px;
+            border-top-right-radius: 25px;
+            transition: transform 0.5s ease;
+          }
+
+          .contact-badge {
+            position: absolute;
+            bottom: -15px;
+            left: 30px;
+            background-color: $brand;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-style: italic;
+            font-family: 'Arial', sans-serif;
+            box-shadow: 0 6px 18px rgba(251, 91, 50, 0.35);
+          }
+        }
+
+        .contact-list {
+          margin-top: 40px;
+          padding: 0 30px;
+          display: flex;
+          flex-direction: column;
+          gap: 25px;
+
+          .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+            &:last-child {
+              border-bottom: none;
+              padding-bottom: 0;
+            }
+
+            .icon-circle {
+              width: 55px;
+              height: 55px;
+              border-radius: 50%;
+              background-color: rgba(255, 255, 255, 0.08);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: $brand;
+              font-size: 22px;
+              transition: 0.3s ease;
+              flex-shrink: 0;
+
+              &:hover {
+                background-color: $brand;
+                color: white;
+                transform: scale(1.06);
+              }
+            }
+
+            .contact-text {
+              display: flex;
+              flex-direction: column;
+              gap: 4px;
+
+              label {
+                color: rgba(245, 248, 250, 0.65);
+                font-size: 14px;
+                cursor: pointer;
+              }
+
+              span {
+                color: white;
+                font-weight: 600;
+                font-size: 17px;
+                word-break: break-word;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .planeinput {
+      width: 52%;
+      background: white;
+      padding: 40px;
+      border-radius: 25px;
+      border: 1px solid rgba(226, 232, 240, 0.8);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      transition: background-color 0.35s ease, border-color 0.35s ease,
+        box-shadow 0.35s ease;
+
+      .planeinput-form {
+        .select-wrapper {
+          position: relative;
+          width: 100%;
+
+          select.custom-input {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            padding-right: 40px;
+            cursor: pointer;
+          }
+
+          .select-icon {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: none;
+            color: #666;
+            transition: transform 0.25s ease, color 0.25s ease;
+
+            &.open {
+              transform: translateY(-50%) rotate(180deg);
+              color: $brand;
+            }
+          }
+        }
+
+        .custom-input {
+          background-color: rgb(245, 248, 250);
+          border: 1px solid transparent;
+          padding: 16px 20px;
+          border-radius: 12px;
+          font-size: 15px;
+          color: #222;
+          outline: none;
+          box-shadow: none;
+          width: 100%;
+          transition: 0.3s ease;
+
+          &::placeholder {
+            color: rgba(22, 36, 61, 0.45);
+          }
+
+          &:focus {
+            background-color: white;
+            border-color: $brand;
+            box-shadow: 0 0 0 3px rgba($brand, 0.14);
+          }
+        }
+
+        .custom-textarea {
+          @extend .custom-input;
+          resize: none;
+          height: auto;
+        }
+
+        .submit-btn {
+          background-color: $brand;
+          color: white;
+          font-weight: bold;
+          padding: 15px 40px;
+          border-radius: 30px;
+          border: none;
+          font-size: 16px;
+          transition: 0.3s ease;
+          box-shadow: 0 5px 15px rgba(251, 91, 50, 0.25);
+          cursor: pointer;
+
+          &:hover {
+            background-color: $navy;
+            color: white;
+            transform: translateY(-2px);
+          }
+        }
+      }
+    }
+  }
+
+  .iconbox {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-top: 80px;
+
+    .singlebox {
+      flex: 1;
+      min-width: 280px;
+      height: auto;
+      min-height: 220px;
+      background-color: rgb(255, 241, 230);
+      border: 1px solid rgba(186, 106, 40, 0.39);
+      border-radius: 15px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+      p {
+        span {
+          a {
+            color: rgb(186, 105, 40);
+            text-decoration: none;
+            font-weight: bold;
+          }
+        }
+      }
+
+      .icontext {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        color: rgb(186, 105, 40);
+        font-size: 36px;
+
+        h3 {
+          color: rgb(91, 53, 22);
+          margin-top: 2px;
+          font-size: 22px;
+        }
+      }
+    }
+  }
+
+  .map {
+    margin-top: 80px;
+    margin-left: -70px;
+    margin-right: -70px;
+    width: calc(100% + 140px);
+
+    iframe {
+      width: 100%;
+      height: 500px;
+      border: 0;
+      display: block;
+      transition: filter 0.35s ease;
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  .contactall {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding-left: 0;
+    padding-right: 0;
+
+    .map {
+      margin-left: calc(-1 * (100vw - 100%) / 2);
+      margin-right: calc(-1 * (100vw - 100%) / 2);
+      width: 100vw;
+    }
+  }
+}
+
+@media (max-width: 1199px) {
+  .contactall {
+    padding-left: 40px;
+    padding-right: 40px;
+
+    .sharp h1 {
+      font-size: 44px;
+    }
+
+    .tracont {
+      gap: 25px;
+
+      .planecard {
+        width: 50%;
+      }
+
+      .planeinput {
+        width: 50%;
+        padding: 30px;
+      }
+    }
+
+    .map {
+      margin-left: -40px;
+      margin-right: -40px;
+      width: calc(100% + 80px);
+    }
+  }
+}
+
+@media (max-width: 991px) {
+
+  .contactall {
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+
+    .sharp h1 {
+      font-size: 36px;
+      width: 100%;
+    }
+
+    .tracont {
+      flex-direction: column;
+      padding-top: 40px;
+      gap: 32px;
+
+      .planecard,
+      .planeinput {
+        width: 100%;
+      }
+    }
+
+    .iconbox {
+      padding-top: 50px;
+
+      .singlebox {
+        width: 100%;
+      }
+    }
+
+    .map {
+      margin-top: 60px;
+      margin-left: -30px;
+      margin-right: -30px;
+      width: calc(100% + 60px);
+
+      iframe {
+        height: 400px;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .contactall {
+    padding-top: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+
+    .sharp {
+      h1 {
+        font-size: 28px;
+        margin-top: 15px;
+      }
+    }
+
+    .tracont {
+      padding-top: 30px;
+      gap: 24px;
+
+      .planecard {
+        .card {
+          border-radius: 16px;
+          padding-bottom: 28px;
+
+          .image-wrapper {
+            height: 220px;
+
+            .planecon {
+              border-top-left-radius: 16px;
+              border-top-right-radius: 16px;
+            }
+
+            .contact-badge {
+              left: 15px;
+              padding: 8px 16px;
+              font-size: 14px;
+            }
+          }
+
+          .contact-list {
+            margin-top: 30px;
+            padding: 0 15px;
+            gap: 18px;
+
+            .contact-item {
+              gap: 12px;
+              padding-bottom: 15px;
+
+              .icon-circle {
+                width: 45px;
+                height: 45px;
+                font-size: 18px;
+              }
+
+              .contact-text {
+                span {
+                  font-size: 15px;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .planeinput {
+        padding: 22px 15px;
+        border-radius: 16px;
+
+        .planeinput-form {
+          .custom-input {
+            padding: 14px 16px;
+            font-size: 14px;
+          }
+
+          .submit-btn {
+            width: 100%;
+            padding: 13px 20px;
+          }
+        }
+      }
+    }
+
+    .iconbox {
+      padding-top: 40px;
+      gap: 20px;
+
+      .singlebox {
+        padding: 20px;
+        min-height: auto;
+      }
+    }
+
+    .map {
+      margin-top: 45px;
+      margin-left: -15px;
+      margin-right: -15px;
+      width: calc(100% + 30px);
+
+      iframe {
+        height: 300px;
+      }
+    }
+  }
+}
+
+.darkmode {
+  .contact-page {
+    background-color: rgb(18, 26, 45);
+  }
+
+  .contactall {
+    .sharp {
+      button {
+        background-color: rgba($brand, 0.16);
+
+        .iconplane,
+        span {
+          color: $brand;
+        }
+      }
+
+      h1 {
+        color: #ffffff;
+      }
+    }
+
+    .tracont {
+      .planecard {
+        .card {
+          background-color: rgb(24, 34, 58);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+
+          .contact-list {
+            .contact-item {
+              border-bottom-color: rgba(255, 255, 255, 0.08);
+
+              .icon-circle {
+                background-color: rgba($brand, 0.14);
+                color: $brand;
+
+                &:hover {
+                  background-color: $brand;
+                  color: #ffffff;
+                }
+              }
+
+              .contact-text {
+                label {
+                  color: #9fb0cc;
+                }
+
+                span {
+                  color: #ffffff;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .planeinput {
+        background-color: rgb(24, 34, 58);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+
+        .planeinput-form {
+          .select-wrapper {
+            .select-icon {
+              color: #9fb0cc;
+
+              &.open {
+                color: $brand;
+              }
+            }
+          }
+
+          .custom-input {
+            background-color: rgb(18, 26, 45);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #f1f5f9;
+
+            &::placeholder {
+              color: rgba(203, 213, 225, 0.45);
+            }
+
+            &:focus {
+              background-color: rgb(15, 22, 40);
+              border-color: $brand;
+              box-shadow: 0 0 0 3px rgba($brand, 0.2);
+            }
+
+            option {
+              background-color: rgb(24, 34, 58);
+              color: #f1f5f9;
+            }
+          }
+
+          .submit-btn {
+            background-color: $brand;
+            color: #ffffff;
+
+            &:hover {
+              background-color: rgb(35, 37, 91);
+              color: #ffffff;
+            }
+          }
+        }
+      }
+    }
+
+    .iconbox {
+      .singlebox {
+        background-color: rgb(24, 34, 58);
+        border-color: rgba($brand, 0.25);
+
+        p {
+          color: #cbd5e1;
+
+          span a {
+            color: $brand;
+          }
+        }
+
+        .icontext {
+          color: $brand;
+
+          h3 {
+            color: #ffffff;
+          }
+        }
+      }
+    }
+  }
+
+  .map iframe {
+    filter: invert(0.84) hue-rotate(180deg) brightness(1.06) contrast(0.88)
+      saturate(0.85);
+  }
+}

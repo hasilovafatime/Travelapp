@@ -1,0 +1,528 @@
+$orange: rgb(251, 91, 50);
+$navy: rgb(36, 38, 92);
+
+@keyframes floatLayer {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.custom {
+  position: relative;
+  background-color: #fcf8f5;
+  padding: 70px 20px 60px;
+  overflow: hidden;
+  transition: background-color 0.35s ease;
+
+  .layer {
+    position: absolute;
+    bottom: -10px;
+    right: 3%;
+    max-width: 420px;
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 1;
+    animation: floatLayer 5s ease-in-out infinite;
+    transition: opacity 0.35s ease, filter 0.35s ease;
+  }
+
+  .testimon {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+    position: relative;
+    z-index: 2;
+
+    button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba($orange, 0.1);
+      color: $orange;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      cursor: default;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+
+      svg {
+        font-size: 15px;
+        transform: rotate(-30deg);
+        transition: transform 0.3s ease;
+      }
+
+      &:hover svg {
+        transform: rotate(-20deg) translateX(2px);
+      }
+    }
+
+    h2 {
+      font-size: 34px;
+      font-weight: 700;
+      color: $navy;
+      line-height: 1.25;
+      margin: 0;
+      transition: color 0.3s ease;
+    }
+  }
+
+  .testimonwrap {
+    position: relative;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px;
+    z-index: 2;
+
+    .testimon-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      border: 1px solid rgba($navy, 0.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      color: $orange;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &.prev {
+        left: 0;
+      }
+      &.next {
+        right: 0;
+      }
+
+      &:hover {
+        background: $orange;
+        color: #fff;
+        border-color: $orange;
+        transform: translateY(-50%) scale(1.1);
+      }
+    }
+  }
+
+  .testimon-swiper {
+    padding: 20px 5px 55px !important;
+
+    .swiper-slide {
+      height: auto !important;
+      display: flex;
+    }
+
+    .swiper-pagination {
+      bottom: 10px !important;
+
+      .swiper-pagination-bullet {
+        width: 10px;
+        height: 10px;
+        background: #b5b5b5;
+        opacity: 1;
+        transition: all 0.3s ease;
+      }
+
+      .swiper-pagination-bullet-active {
+        background: $orange;
+        width: 22px;
+        border-radius: 5px;
+      }
+    }
+  }
+
+  .customsingle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    border-radius: 22px;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    box-shadow: 0 10px 35px rgba($navy, 0.05);
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease,
+      border-color 0.35s ease, background-color 0.35s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 48px rgba($navy, 0.12);
+      border-color: rgba($orange, 0.25);
+
+      .customimg img {
+        transform: scale(1.06);
+      }
+    }
+
+    .blue-bg-shape {
+      display: none;
+    }
+
+    .card-date {
+      position: absolute;
+      top: 22px;
+      right: 22px;
+      z-index: 3;
+      font-size: 12px;
+      font-weight: 600;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+
+    .card-header {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 26px 110px 26px 28px;
+      background: $navy;
+      overflow: hidden;
+      transition: background-color 0.35s ease;
+
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: -70px;
+        right: -50px;
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        background: rgba($orange, 0.18);
+        pointer-events: none;
+      }
+
+      .customimg {
+        position: relative;
+        z-index: 1;
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 3px solid $orange;
+        flex-shrink: 0;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform 0.35s ease;
+        }
+      }
+
+      .user-info {
+        position: relative;
+        z-index: 1;
+        min-width: 0;
+
+        .stars {
+          color: #ffb800;
+          font-size: 13px;
+          letter-spacing: 2px;
+          margin-bottom: 4px;
+        }
+
+        h3 {
+          font-size: 18px;
+          font-weight: 700;
+          color: #ffffff;
+          margin: 0 0 2px 0;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        p {
+          font-size: 13px;
+          color: #9fb0cc;
+          margin: 0;
+          font-weight: 500;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+    }
+
+    .description {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      font-size: 15px;
+      line-height: 1.75;
+      color: #475569;
+      margin: 0;
+      padding: 26px 90px 56px 28px;
+      transition: color 0.35s ease;
+    }
+
+    .quote-icon {
+      position: absolute;
+      bottom: 0;
+      right: 24px;
+      z-index: 1;
+      font-size: 80px;
+      line-height: 1;
+      color: rgba($orange, 0.14);
+      font-family: Georgia, serif;
+      pointer-events: none;
+      user-select: none;
+    }
+  }
+}
+
+
+@media (max-width: 1200px) {
+  .custom {
+    padding: 85px 20px 80px;
+
+    .testimonwrap {
+      padding: 0 40px;
+    }
+
+    .customsingle .card-header {
+      padding: 24px 100px 24px 24px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .custom {
+    padding: 70px 15px;
+
+    .layer {
+      max-width: 300px;
+    }
+
+    .testimon {
+      margin-bottom: 40px;
+
+      h2 {
+        font-size: 28px;
+      }
+    }
+
+    .testimonwrap {
+      padding: 0 35px;
+
+      .testimon-nav {
+        width: 36px;
+        height: 36px;
+      }
+    }
+
+    .customsingle {
+      .card-header {
+        padding: 22px 92px 22px 20px;
+        gap: 14px;
+
+        .customimg {
+          width: 64px;
+          height: 64px;
+        }
+      }
+
+      .description {
+        padding: 22px 68px 48px 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .custom {
+    padding: 50px 10px;
+
+    .layer {
+      display: none;
+    }
+
+    .testimon {
+      margin-bottom: 28px;
+
+      button {
+        font-size: 12px;
+        padding: 6px 16px;
+      }
+
+      h2 {
+        font-size: 24px;
+      }
+    }
+
+    .testimonwrap {
+      padding: 0;
+
+      .testimon-nav {
+        display: none;
+      }
+    }
+
+    .testimon-swiper {
+      padding: 12px 2px 48px !important;
+    }
+
+    .customsingle {
+      border-radius: 18px;
+
+      .card-date {
+        top: 14px;
+        right: 14px;
+        font-size: 11px;
+        padding: 3px 10px;
+      }
+
+      .card-header {
+        padding: 40px 16px 18px;
+        gap: 12px;
+
+        .customimg {
+          width: 56px;
+          height: 56px;
+        }
+
+        .user-info {
+          h3 {
+            font-size: 16px;
+          }
+          p {
+            font-size: 12px;
+          }
+        }
+      }
+
+      .description {
+        padding: 20px 52px 42px 16px;
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      .quote-icon {
+        font-size: 64px;
+        right: 14px;
+      }
+    }
+  }
+}
+
+
+.darkmode {
+  .custom {
+    background-color: rgb(18, 26, 45);
+border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+
+    .layer {
+      opacity: 0.08;
+      filter: brightness(1.8);
+    }
+
+    .testimon {
+      button {
+        background: rgba($orange, 0.16);
+        color: $orange;
+      }
+
+      h2 {
+        color: #ffffff;
+      }
+    }
+
+    .testimonwrap {
+      .testimon-nav {
+        background: rgb(26, 37, 64);
+        color: $orange;
+        border-color: rgba(255, 255, 255, 0.12);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+
+        &:hover {
+          background: $orange;
+          color: #ffffff;
+          border-color: $orange;
+        }
+      }
+    }
+
+    .testimon-swiper {
+      .swiper-pagination {
+        .swiper-pagination-bullet {
+          background: #556277;
+        }
+
+        .swiper-pagination-bullet-active {
+          background: $orange;
+        }
+      }
+    }
+
+    .customsingle {
+      background: rgb(24, 34, 58);
+      border-color: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+
+      &:hover {
+        border-color: rgba($orange, 0.45);
+        box-shadow: 0 20px 42px rgba(0, 0, 0, 0.45);
+      }
+
+      .card-header {
+        background: linear-gradient(
+          125deg,
+          rgba($orange, 0.15) 0%,
+          rgb(30, 43, 76) 55%,
+          rgb(18, 26, 45) 100%
+        );
+        border-bottom: 1px solid rgba($orange, 0.28);
+
+        &::after {
+          background: radial-gradient(
+            circle,
+            rgba($orange, 0.25) 0%,
+            rgba($orange, 0) 70%
+          );
+        }
+
+        .user-info {
+          h3 {
+            color: #ffffff;
+          }
+
+          p {
+            color: #b8c7e0;
+          }
+        }
+      }
+
+      .card-date {
+        background: rgba($orange, 0.18);
+        border-color: rgba($orange, 0.35);
+        color: #ffe0d6;
+      }
+
+      .description {
+        color: #cbd5e1;
+      }
+
+      .quote-icon {
+        color: rgba($orange, 0.24);
+      }
+    }
+  }
+}

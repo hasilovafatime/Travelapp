@@ -1,0 +1,28 @@
+html {
+  scrollbar-gutter: stable;
+ 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+&.darkmode {
+    background-color: rgb(18, 26, 45);
+    color: #f8fafc;
+  }
+
+  &.lightmode{
+    background-color: white;
+  }
+  
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}

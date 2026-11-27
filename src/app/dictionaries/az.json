@@ -1,0 +1,274 @@
+{
+    "nav":{
+    "home":"Ana səhifə",
+    "about": "Haqqımızda",
+    "tour": "Turlar",
+    "desti": "Məkanlar",
+    "pages": "Səhifələr",
+    "con": "Əlaqə",
+    "check": "Sifarişin rəsmiləşdirilməsi",
+    "members": "Bələdçilər",
+    "dash": "Admin Panel"
+
+
+    },
+    "hero": {
+        "title":"Xəyallarınızdakı İstirahəti Planlayın",
+        "herotit":"Macəraya Gedən Yolunuz Buradan Başlayır",
+        "disco":"İndi Kəşf Edin",
+        "rating": "Reytinq",
+        "desti": "Məkanlar"
+    },
+    
+  "contact": {
+    "selectCountry": "Ölkə seçin",
+    "title": "Əlaqə",
+  "btnText": "Bizimlə Əlaqə",
+  "heading": "Bizimlə istənilən vaxt əlaqə saxlayın",
+  "badge": "Əlaqə Məlumatları",
+  "hotline": "Qaynar Xətt",
+  "sendEmail": "E-poçt Göndərin",
+  "address": "Ünvanımız",
+  "namePlaceholder": "Adınız",
+  "phonePlaceholder": "Telefon Nömrəniz",
+  "emailPlaceholder": "E-poçt Ünvanınız",
+  "messagePlaceholder": "Mesajınızı yazın",
+  "sendBtn": "Mesaj Göndər",
+    "successMsg": "Mesaj uğurla göndərildi",
+    "countries": {
+      "Kenya": "Keniya",
+      "Australia": "Avstraliya",
+      "Switzerland": "İsveçrə",
+      "Austria": "Avstriya",
+      "Iceland": "İslandiya",
+      "Peru": "Peru",
+      "Indonesia": "İndoneziya",
+      "France": "Fransa",
+      "Norway": "Norveç",
+      "Canada": "Kanada"
+    }
+  
+},
+
+  "common": {
+    "home": "Ana səhifə"
+  },
+  "footer": {
+    "description": "Səyahətinizin hər detalına zəmanət veririk.",
+    "callUs": "7/24 Bizə zəng edin",
+    "followUs": "Bizi izləyin -",
+    "quickLinks": {
+      "title": "Sürətli Keçidlər",
+      "featuredTours": "Ana səhifə",
+      "destinations": "Haqqımızda",
+      "travelGuides": "Məkanlar",
+      "travelInsurance": "Tez-Tez Verilən Suallar",
+      "tourType": "Əlaqə"
+    },
+    "popularLocation": {
+      "title": "Məşhur Bölmələr",
+      "featuredTours": "Savannalar",
+      "destinations": "Alp Zirvələri",
+      "travelGuides": "Buzlaqlar",
+      "travelInsurance": "Tropik Adalar",
+      "tourType": "Qayalıqlar"
+    },
+    "newsletter": {
+      "title": "Xəbər Bülleteni",
+      "subtitle": "Yeniliklərdən xəbərdar olmaq üçün abunə olun",
+      "placeholder": "E-poçt ünvanınız",
+      "button": "Abunə ol"
+    },
+    "copyright": "Müəllif hüquqları © 2026, Bütün hüquqlar qorunur.Havezich tərəfindən hazırlanmışdır."
+  },
+  "cart": {
+    "head": "Səbətim",
+    "title": "Səbət",
+    "img": "Şəkil",
+    "tourName": "Turun adı",
+    "price": "Qiymət",
+    "quantity": "Say",
+    "date": "Tarix",
+    "delete": "Sil",
+    "clearAll": "Hamısını təmizlə",
+    "orderSummary": "Sifariş Xülasəsi",
+    "totalPrice": "Ümumi Qiymət",
+    "proceedToCheckout": "Sifarişi rəsmiləşdir",
+    "noDateSelected": "Tarix seçilməyib",
+    "qtyDecreased": "Say azaldıldı!",
+    "qtyUpdated": "Say yeniləndi!",
+    "deleteConfirmTitle": "Əminsiniz?",
+    "deleteConfirmText": "Bu əməliyyatı geri qaytara bilməyəcəksiniz!",
+    "deleteConfirmBtn": "Bəli, sil!",
+    "deleteCancelBtn": "Xeyr, ləğv et",
+    "deletedTitle": "Silindi!",
+    "deletedText": "Məhsul səbətdən silindi.",
+    "empty": "Ohhh... Səbətiniz boşdur"
+
+  },
+  "checkout": {
+    "title": "Səyahətlərin Yoxlanılması",
+    "fname": "Ad",
+    "lname": "Soyad",
+    "email": "E-poçt",
+    "city": "Şəhər",
+    "country": "Ölkə",
+    "payNow": "İndi ödə",
+    "orderSummary": "Sifariş Xülasəsi",
+    "date": "Tarix",
+    "personCount": "Şəxs sayı",
+    "price": "Qiymət",
+    "totalAmount": "Yekun məbləğ",
+    "notSelected": "Seçilməyib",
+    "fillRequired": "Zəhmət olmasa bütün tələb olunan xanaları doldurun.",
+    "successTitle": "Ödəniş Uğurludur!",
+    "successText": "Sifarişiniz uğurla tamamlandı.",
+    "errorTitle": "Ödəniş Xətası",
+    "errorText": "Ödəniş zamanı xəta baş verdi. Zəhmət olmasa yenidən cəhd edin."
+  },
+  "filter": {
+    "destinations": "Məkanlar",
+    "tourtypes": "Tur növləri",
+    "activity": "Fəaliyyət",
+    "duration": "Müddət",
+    "price": "Qiymət"
+},
+"about": {
+    "get_to_know_us": "BİZİ TANIYIN",
+    "title": "Dünyanı Şirkətimizlə Kəşf Edin",
+    "description": "10 ildən çoxdur ki, bənzərsiz, təhlükəsiz və unudulmaz səyahət təcrübələri yaradırıq. Məqsədimiz sizi dünyanın gizli gözəllikləri ilə birləşdirməkdir.",
+    "free_consultation": {
+      "title": "Pulsuz Məsləhət",
+      "description": "Xəyallarınızdakı tətil planını hazırlamaq üçün fərdi və ödənişsiz konsultasiya alın."
+    },
+    "features": [
+      "10+ İllik Peşəkar Səyahət Təcrübəsi",
+      "100% Çevik və Xüsusi Tur Paketləri",
+      "Mütəxəssis və Sertifikatlı Yerli Bələdçilər"
+    ],
+    "explore_more": "Daha Çox Kəşf Et",
+    "beautiful_places": "Möhtəşəm Məkanlar"
+  },
+  "testimonials": {
+    "badge": "RƏYLƏR",
+    "title": "Haqqımızda Nə Deyirlər?",
+    "items": [
+      {
+        "id": 1,
+        "customer": "David Brown",
+        "profession": "Təsisçi və İcraçı Direktor",
+        "description": "Turu Travivu vasitəsilə bron etmək verdiyimiz əla qərar idi! Səyahət proqramı mükəmməl təşkil olunmuşdu və bələdçilər çox bilgili idi. Şiddətlə tövsiyə edirəm!"
+      },
+      {
+        "id": 2,
+        "customer": "Wade Warren",
+        "profession": "Satış üzrə Prezident",
+        "description": "Əvvəldən sona qədər unudulmaz bir təcrübə oldu. Müştəri dəstəyi komandası səyahətimizin rahat keçməsi üçün əlindən gələni etdi."
+      },
+      {
+        "id": 3,
+        "customer": "Jessica Anderson",
+        "profession": "Kontent Yaradıcısı",
+        "description": "Möhtəşəm xidmət və inanılmaz istiqamət seçimləri. Hər şey böyük diqqətlə idarə olundu. Növbəti tətilimi mütləq onlarla planlaşdıracağam!"
+      },
+      {
+        "id": 4,
+        "customer": "Alex Watson",
+        "profession": "Veb Dizayner",
+        "description": "Əla səyahət platforması! Ən yaxşı turları tapıb bron etmək cəmi bir neçə klik aldı. Ailə tətilimizi tamamilə stresssiz etdi."
+      }
+    ]
+  },
+ 
+  "choose": {
+    "badge": "NİYƏ BİZ",
+    "title": "Niyə Şirkətimizi Seçməlisiniz?",
+    "btn": "Ətraflı Bax",
+    "f1": "Peşəkar və Sertifikatlı",
+    "f2": "Ən Yaxşı Qiymət Zəmanəti",
+    "f3": "Anında Tur Rezervasiyası",
+    "f4": "Təcrübəli Bələdçi"
+  },
+  "gotravel": {
+    "badge": "NİYƏ BİZ",
+    "title": "Niyə Şirkətimizi Seçməlisiniz?",
+    "desc": "Bütün dünyada rahat, təhlükəsiz və sərfəli turlar təşkil edirik. Çoxillik təcrübəmiz və peşəkar komandamızla xəyalınızdakı tətili reallığa çeviririk.",
+    "price_title": "Ən Yaxşı Qiymət Zəmanəti",
+    "price_desc": "Gizli ödənişlər olmadan, tam şəffaf qiymətlərlə büdcənizə uyğun yüksək səviyyəli tur paketləri təqdim edirik.",
+    "happy_travelers": "Məmnun Səyahətçi",
+    "satisfaction_rate": "Məmnuniyyət Dərəcəsi",
+    "btn": "Daha Çox Kəşf Et"
+  },
+   "members": {
+    "guide": "Tur Bələdçiləri",
+    "aboutguide": "Haqqımda",
+    "exp": "Təcrübələr",
+    "discount": "Endirim",
+    "desc": "Peşəkar komandamızla dünyanın dörd bir yanına unudulmaz səyahətlər təşkil edirik. Hər bir tur paketi sizin rahatlığınız, təhlükəsizliyiniz və yeni kəşfləriniz üçün xüsusi olaraq planlaşdırılır.",
+    "mtitle": "Səmimi Bələdçilər",
+    "m1title": "Təhlükəsiz Səyahət",
+     "desc2": "Təcrübəli bələdçilərimiz hər addımda sizə dəstək olaraq bölgənin mədəniyyətini yaxından tanıdır",
+    "desc3": "Səyahətiniz boyu tam sığorta və etibarlı marşrutlarla rahatlığınızı təmin edirik.",
+    "award": "Uğurlu Təcrübə",
+    "span1": "Hər büdcəyə və zövqə uyğun fərdi tur paketləri",
+    "span2": "24/7 operativ müştəri dəstəyi və otel rezervasiyası",
+    "span3": "Yerli tarixi məkanlara eksklüziv ekskursiyalar"
+
+
+  },
+  "wishlist": {
+    "empty": "Ohhh... Sevimlilər boşdur",
+    "emptySub": "Amma belə qalmalı deyil.",
+    "explore": "Turlara bax",
+    "title": "Sevimlilər",
+    "clear": "Hamısını təmizlə",
+    "price": "Qiymət",
+    "remove": "Sil",
+    "summary": "Yekun",
+    "saved": "Saxlanılan turlar",
+    "total": "Ümumi qiymət",
+    "bookAll": "Hamısını sifariş et",
+    "more": "Daha çox tur əlavə et"
+  },
+   "faq": {
+"title": "Tez-tez Verilən Suallar",
+"ques": "Cavab almaq istədiyiniz suallarınız var?"
+  },
+  "sidebar": {
+    "title": "Dünyanı kəşf et, macəranı tam yaşa!",
+    "cont": "Əlaqə saxlayın",
+    "Follow":"Bizi Izləyin"
+  },
+  "login": {
+   "welcomeTitle": "Xoş gəlmisiniz!",
+    "redirectingAdmin": "Admin panelə yönləndirilirsiniz...",
+    "redirectingTours": "Turlara yönləndirilirsiniz...",
+    "loggedInText": "Hesaba daxil olmusunuz.",
+    "adminPanel": "Admin Panel",
+    "viewTours": "Turlara bax",
+    "logout": "Çıxış",
+    "title": "Daxil ol",
+    "registerTitle": "Qeydiyyat",
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Şifrə",
+    "fullNamePlaceholder": "Ad və soyad",
+    "noAccount": "Hesabın yoxdur?",
+    "acco": "Hesabın var?",
+    "registerSuccess": "Qeydiyyat uğurludur! Emailinizi təsdiqləyin.",
+    "team": "Komandamızla Tanış Olun"
+  },
+  "blog": {
+    "ourBlog": "Bloqumuz",
+    "latestTravelStories": "Ən son səyahət hekayələri və məsləhətlər",
+    "viewAllPosts": "Bütün yazılara bax",
+    "featuredTours": "Seçilmiş turlar",
+    "mostFavoriteTourPlace": "Ən sevimli tur məkanları",
+    "activities": "Fəaliyyətlər",
+    "exploreActivities": "Dünyadakı maraqlı fəaliyyətləri kəşf edin",
+    "exploreMore": "Daha çox kəşf et"
+  }
+
+}
+
+
+

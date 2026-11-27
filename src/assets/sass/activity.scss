@@ -1,0 +1,319 @@
+$brand: rgb(251, 91, 50);
+$navy: #16243d;
+$card-navy: rgb(36, 38, 92);
+$orange-hover: rgba(251, 91, 50, 0.6);
+
+.activity {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  background-image: var(--activity-bg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(245, 247, 250, 0.88);
+    z-index: 1;
+    transition: background-color 0.35s ease;
+  }
+
+  .activity-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    min-width: 0;
+  }
+
+  .slider-wrapper {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .activity-swiper {
+    width: 100%;
+    padding-bottom: 24px;
+  }
+
+  .activity-header {
+    position: relative;
+    margin-bottom: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .subtitle {
+      display: block;
+      margin-bottom: 8px;
+      color: $brand;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+
+    .title {
+      max-width: 600px;
+      color: $card-navy;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.2;
+      word-break: break-word;
+    }
+
+    .explore-more-btn {
+      position: absolute;
+      top: 15px;
+      right: 0;
+      padding: 13px 28px;
+      border: none;
+      border-radius: 30px;
+      background-color: $card-navy;
+      color: #ffffff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+      text-decoration: none !important;
+      white-space: nowrap;
+
+      &:hover {
+        background-color: $brand;
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+  .activity-card {
+    width: 100%;
+    padding: 25px 0 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .image-holder {
+      width: 100%;
+      height: 400px;
+      overflow: hidden;
+      border-top-left-radius: 180px;
+      border-top-right-radius: 180px;
+
+      a {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.35s ease;
+      }
+    }
+
+    &:hover .image-holder img {
+      transform: scale(1.04);
+    }
+
+    .card-content {
+      position: relative;
+      z-index: 2;
+      width: 86%;
+      margin-top: -120px;
+      padding: 36px 20px 38px;
+      border-radius: 20px;
+      background-color: #ffffff;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      text-align: center;
+      transition: background-color 0.35s ease;
+
+      &:hover {
+        background-color: $card-navy;
+
+        .activity-title,
+        .desc {
+          color: #ffffff;
+        }
+      }
+
+      .listings-badge {
+        position: absolute;
+        top: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 46px;
+        height: 46px;
+        border: none;
+        border-radius: 50%;
+        background-color: $brand;
+        color: #ffffff;
+        font-size: 19px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+      .activity-title {
+        margin: 8px 0 10px;
+        color: $card-navy;
+        font-size: 22px;
+        font-weight: 800;
+        transition: color 0.35s ease;
+      }
+
+      .desc {
+        margin-bottom: 14px;
+        color: #4a5568;
+        font-size: 14px;
+        line-height: 1.6;
+        transition: color 0.35s ease;
+      }
+
+      .arrow-btn {
+        position: absolute;
+        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 42px;
+        height: 42px;
+        border: none;
+        border-radius: 50%;
+        background-color: $brand;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: 0.25s ease;
+
+        &:hover {
+          background-color: $orange-hover;
+          color: $card-navy;
+          transform: translateX(-50%) scale(1.08);
+        }
+      }
+    }
+  }
+}
+
+.darkmode {
+  .activity {
+    &::before {
+      background-color: rgb(18, 26, 45);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .activity-header {
+      .title {
+        color: #ffffff;
+      }
+
+      .explore-more-btn {
+        background-color: $brand;
+        color: #ffffff;
+
+        &:hover {
+          background-color: $orange-hover;
+          color: $navy;
+        }
+      }
+    }
+
+    .activity-card {
+      .card-content {
+        background-color: rgb(24, 34, 58);
+
+        &:hover {
+          background-color: rgb(35, 37, 91);
+
+          .activity-title,
+          .desc {
+            color: #ffffff;
+          }
+        }
+
+        .activity-title {
+          color: #ffffff;
+        }
+
+        .desc {
+          color: #b5c2d6;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .activity {
+    min-height: auto;
+    padding: 65px 15px;
+
+    .activity-header {
+      margin-bottom: 32px;
+
+      .title {
+        font-size: 32px;
+      }
+
+      .explore-more-btn {
+        position: static;
+        margin-top: 18px;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .activity {
+    padding: 50px 15px;
+
+    .activity-header {
+      margin-bottom: 24px;
+
+      .title {
+        font-size: 26px;
+      }
+
+      .explore-more-btn {
+        margin-top: 16px;
+        padding: 11px 22px;
+        font-size: 14px;
+      }
+    }
+
+    .activity-card {
+      padding: 16px 0 28px;
+
+      .image-holder {
+        height: 290px;
+        border-top-left-radius: 130px;
+        border-top-right-radius: 130px;
+      }
+
+      .card-content {
+        width: 90%;
+        margin-top: -90px;
+        padding: 32px 16px 34px;
+
+        .activity-title {
+          font-size: 19px;
+        }
+
+        .desc {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}

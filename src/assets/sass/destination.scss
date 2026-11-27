@@ -1,0 +1,279 @@
+$brand: rgb(251, 91, 50);
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.desticontainer {
+  width: 100%;
+  padding: 80px 60px 100px 90px;
+  transition: background-color 0.35s ease;
+height: auto;
+  .desticard {
+    position: relative;
+    height: 430px;
+    width: 98%;
+    overflow: hidden;
+    border-radius: 1rem;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    opacity: 0;
+    animation: cardIn 0.6s ease forwards;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.28);
+    }
+
+    a {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.85);
+      transition: transform 0.6s ease, filter 0.6s ease;
+    }
+
+    &:hover .card-img {
+      transform: scale(1.1);
+      filter: brightness(0.6);
+    }
+
+    .card-img-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.5rem;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.78),
+        rgba(0, 0, 0, 0.15) 45%,
+        transparent 70%
+      );
+      pointer-events: none;
+    }
+
+    .badgecategory {
+      align-self: flex-start;
+      margin-bottom: 0.6rem;
+      padding: 5px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 20px;
+      background-color: $brand;
+      color: #fff;
+      transition: transform 0.4s ease, background-color 0.3s ease;
+    }
+
+    .title {
+      position: relative;
+      margin: 0 0 0.4rem;
+      padding-bottom: 0.5rem;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #fff;
+      transition: transform 0.4s ease;
+
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 30px;
+        height: 3px;
+        border-radius: 3px;
+        background-color: $brand;
+        transition: width 0.4s ease;
+      }
+    }
+
+    .country {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.85);
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .arrowbtn {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: $brand;
+      color: #fff;
+      font-size: 1.2rem;
+      box-shadow: 0 6px 16px rgba(251, 91, 50, 0.35);
+      opacity: 0;
+      transform: translate(-10px, 10px);
+      transition: opacity 0.35s ease, transform 0.35s ease,
+        background-color 0.3s ease;
+    }
+
+    &:hover {
+      .arrowbtn {
+        opacity: 1;
+        transform: translate(0, 0) scale(1.06);
+      }
+
+      .badgecategory,
+      .title,
+      .country {
+        transform: translateY(-6px);
+      }
+
+      .title::after {
+        width: 80px;
+      }
+    }
+  }
+}
+
+
+@media (min-width: 1600px) {
+  .desticontainer {
+    padding: 80px 80px 80px 100px;
+
+    .desticard {
+      height: 490px;
+    }
+  }
+}
+
+@media (max-width: 1199px) {
+  .desticontainer {
+    padding: 80px 30px 80px 45px;
+
+    .desticard {
+      width: 100%;
+      height: 400px;
+
+      .title {
+        font-size: 1.4rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .desticontainer {
+    padding: 80px 16px 80px 16px;
+
+    .desticard {
+      width: 100%;
+      height: 340px;
+      border-radius: 0.9rem;
+
+      .card-img-overlay {
+        padding: 1.15rem;
+      }
+
+      .title {
+        font-size: 1.25rem;
+      }
+
+      .arrowbtn {
+        width: 38px;
+        height: 38px;
+        top: 14px;
+        right: 14px;
+        opacity: 1;
+        transform: translate(0, 0);
+        font-size: 1.05rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .desticontainer {
+    padding: 80px 12px 80px 12px;
+
+    .desticard {
+      height: 290px;
+
+      .badgecategory {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+      }
+
+      .title {
+        font-size: 1.15rem;
+      }
+    }
+  }
+}
+
+
+.darkmode {
+  .desticontainer {
+    background-color: rgb(18, 26, 45);
+
+    .desticard {
+      background-color: rgb(24, 34, 58);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+
+      &:hover {
+        border-color: rgba($brand, 0.45);
+        box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5);
+      }
+
+      .card-img {
+        filter: brightness(0.78);
+      }
+
+      &:hover .card-img {
+        filter: brightness(0.55);
+      }
+
+      .card-img-overlay {
+        background: linear-gradient(
+          to top,
+          rgba(10, 15, 28, 0.88),
+          rgba(18, 26, 45, 0.22) 48%,
+          transparent 75%
+        );
+      }
+
+      .badgecategory {
+        background-color: $brand;
+        color: #fff;
+      }
+
+      .title {
+        color: #ffffff;
+      }
+
+      .country {
+        color: rgba(226, 232, 240, 0.9);
+      }
+
+      .arrowbtn {
+        background-color: $brand;
+        color: #fff;
+        box-shadow: 0 6px 18px rgba(251, 91, 50, 0.4);
+      }
+    }
+  }
+}
