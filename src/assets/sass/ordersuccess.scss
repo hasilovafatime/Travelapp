@@ -266,87 +266,92 @@
 .darkmode {
   .order-success-section {
     background-color: rgb(18, 26, 45);
-.order-success-wrapper{
-  
-    .order-success-card {
-      background-color: rgb(24, 34, 58);
-      border-color: rgba(251, 91, 50, 0.35);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 
-      .order-loading-text {
-        color: #cbd5e1;
-      }
+    .order-success-wrapper {
+      .order-success-card {
+        background-color: rgb(24, 34, 58);
+        border-color: rgba(251, 91, 50, 0.35);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 
-      .order-notfound-title {
-        color: #ffffff;
-      }
+        .order-loading-text {
+          color: #cbd5e1;
+        }
 
-      .order-success-header {
-        border-bottom-color: rgba(255, 255, 255, 0.14);
-
-        h2 {
+        .order-notfound-title {
           color: #ffffff;
         }
 
-        p {
-          color: #94a3b8;
-        }
-      }
+        .order-success-header {
+          border-bottom-color: rgba(255, 255, 255, 0.14);
 
-      .order-meta-grid .order-meta-box {
-        background-color: rgb(18, 26, 45);
-        border-color: rgba(255, 255, 255, 0.1);
+          h2 {
+            color: #ffffff;
+          }
 
-        span {
-          color: #94a3b8;
-        }
-
-        strong {
-          color: #ffffff;
-        }
-      }
-
-      .ordered-items-box {
-        background-color: rgb(18, 26, 45);
-        border-color: rgba(255, 255, 255, 0.1);
-
-        h4 {
-          color: #ffffff;
-          border-bottom-color: rgba(255, 255, 255, 0.1);
+          p {
+            color: #94a3b8;
+          }
         }
 
-        .ordered-item-row {
-          border-bottom-color: rgba(255, 255, 255, 0.08);
+        .order-meta-grid .order-meta-box {
+          background-color: rgb(18, 26, 45);
+          border-color: rgba(255, 255, 255, 0.1);
 
-          .ordered-item-info {
-            h5 {
-              color: #ffffff;
-            }
+          span {
+            color: #94a3b8;
+          }
 
-            p {
-              color: #94a3b8;
+          strong {
+            color: #ffffff;
+          }
+        }
+
+        .ordered-items-box {
+          background-color: rgb(18, 26, 45);
+          border-color: rgba(255, 255, 255, 0.1);
+
+          h4 {
+            color: #ffffff;
+            border-bottom-color: rgba(255, 255, 255, 0.1);
+          }
+
+          .ordered-item-row {
+            border-bottom-color: rgba(255, 255, 255, 0.08);
+
+            .ordered-item-info {
+              h5 {
+                color: #ffffff;
+              }
+
+              p {
+                color: #94a3b8;
+              }
             }
           }
-}
         }
-      }
 
-      .order-total-bar {
-        background-color: rgb(14, 20, 36);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-      }
+        .order-total-bar {
+          background-color: rgb(14, 20, 36);
+          border: 1px solid rgba(255, 255, 255, 0.08);
 
-      .order-actions-group .order-secondary-btn {
-        color: #e2e8f0;
-        border-color: rgba(255, 255, 255, 0.22);
+          span {
+            color: #ffffff;
+          }
+        }
 
-        &:hover {
-          border-color: rgb(251, 91, 50);
-          color: rgb(251, 91, 50);
+        .order-actions-group .order-secondary-btn {
+          color: #ffffff;
+          border-color: rgba(255, 255, 255, 0.22);
+
+          &:hover {
+            border-color: rgb(251, 91, 50);
+            color: rgb(251, 91, 50);
+          }
         }
       }
     }
   }
+}
 
 
 @media (min-width: 1400px) {
