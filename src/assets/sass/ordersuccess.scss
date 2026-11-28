@@ -337,15 +337,27 @@
           span {
             color: #ffffff;
           }
+
+          strong {
+            color: rgb(251, 91, 50);
+          }
         }
 
         .order-actions-group .order-secondary-btn {
           color: #ffffff;
           border-color: rgba(255, 255, 255, 0.22);
 
+          svg {
+            color: #ffffff;
+          }
+
           &:hover {
             border-color: rgb(251, 91, 50);
             color: rgb(251, 91, 50);
+
+            svg {
+              color: rgb(251, 91, 50);
+            }
           }
         }
       }
