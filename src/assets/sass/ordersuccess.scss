@@ -266,7 +266,8 @@
 .darkmode {
   .order-success-section {
     background-color: rgb(18, 26, 45);
-
+.order-success-wrapper{
+  
     .order-success-card {
       background-color: rgb(24, 34, 58);
       border-color: rgba(251, 91, 50, 0.35);
@@ -326,6 +327,7 @@
               color: #94a3b8;
             }
           }
+}
         }
       }
 
