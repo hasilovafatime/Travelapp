@@ -138,7 +138,7 @@ const CheckoutPage: React.FC = () => {
   const serviceFee = displayItemsCount > 0 ? 5 : 0;
   const finalTotal = Math.max(0, calculatedSubtotal - discountAmount + serviceFee);
 
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     try {
       const { fname, lname, email, city, country } = formData;
@@ -153,32 +153,36 @@ const CheckoutPage: React.FC = () => {
         return;
       }
 
-      const { error } = await supabase.from("orders").insert([
-        {
-          fname,
-          lname,
-          email,
-          city,
-          country,
-          total_price: finalTotal,
-          items: validItems,
-        },
-      ]);
+      const newWindow = window.open("", "_blank");
 
-      if (error) {
+      const { data, error } = await supabase
+        .from("orders")
+        .insert([
+          {
+            fname,
+            lname,
+            email,
+            city,
+            country,
+            total_price: finalTotal,
+            items: validItems,
+          },
+        ])
+        .select()
+        .single();
+
+      if (error || !data) {
+        newWindow?.close();
         throw error;
       }
 
-      Swal.fire({
-        icon: "success",
-        title: dict.checkout.successTitle,
-        text: dict.checkout.successText,
-        confirmButtonColor: "rgb(251, 91, 50)",
-        scrollbarPadding: false,
-      }).then(() => {
-        emptyCart();
-        router.push(`/${lang}/tour`);
-      });
+      emptyCart();
+
+      if (newWindow) {
+        newWindow.location.href = `/${lang}/checkout/${data.id}`;
+      }
+
+      router.push(`/${lang}/tour`);
     } catch (error: any) {
       console.error("Error during form submission:", error);
       Swal.fire({

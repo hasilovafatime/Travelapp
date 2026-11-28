@@ -142,14 +142,15 @@ overflow-x: hidden;
       font-weight: 700;
       color: #ffffff;
       background: $brand;
-      border: none;
+      border: 1px solid $brand;
       border-radius: 26px;
       cursor: pointer;
       transition: all 0.3s ease;
       box-shadow: 0 6px 20px rgba(251, 91, 50, 0.28);
 
       &:hover {
-        background: #9d561d;
+        background: rgb(228, 83, 46);
+        color: white;
         transform: translateY(-2px);
       }
     }
@@ -238,7 +239,8 @@ overflow-x: hidden;
           transition: background-color 0.3s ease;
 
           &:hover {
-            background: #9d561d;
+            background: rgb(228, 83, 46);
+        color: white;
           }
         }
       }

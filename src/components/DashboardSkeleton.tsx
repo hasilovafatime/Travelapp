@@ -24,10 +24,9 @@ export default function DashboardSkeleton({
 
     >
       <div aria-busy="true" aria-label={isAz ? "İdarə paneli yüklənir" : "Loading dashboard"}>
-        <Breadcrump title={isAz ? "İdarə paneli" : "Dashboard"} />
+        <Breadcrump title={isAz ? "Admin paneli" : "Dashboard"} />
 
         <div className="dashcontainer">
-          {/* Başlıq */}
           <h2 className="dashtitle">
             <Skeleton width={isAz ? 240 : 220} height={32} />
           </h2>
